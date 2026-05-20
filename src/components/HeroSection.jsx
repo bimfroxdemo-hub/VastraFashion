@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
 import { FaShoppingBag } from "react-icons/fa";
-import hero1 from "/public/cloth/mainhero.png";
-import hero2 from "/public/cloth/newarrival.png";
-import hero3 from "/public/cloth/women1.png";
-import hero4 from "/public/cloth/kidshero.png";
+import hero1 from "/cloth/mainhero.png";
+import hero2 from "/cloth/newarrival.png";
+import hero3 from "/cloth/women1.png";
+import hero4 from "/cloth/kidshero.png";
 
 const images = [hero1, hero2, hero3, hero4];
 

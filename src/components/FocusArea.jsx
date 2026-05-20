@@ -5,9 +5,9 @@ const FocusArea = () => {
     <section className="relative w-screen h-screen overflow-hidden mb-10">
       {/* Responsive Image Wrapper */}
       <picture>
-        <source srcSet="../../public/cloth/FocusMobile.png" media="(max-width: 639px)" />
-        <source srcSet="../../public/cloth/FocusMobile.png" media="(max-width: 1023px)" />
-        <source srcSet="../../public/cloth/Focuss.png" media="(min-width: 1024px)" />
+        <source srcSet="../../cloth/FocusMobile.png" media="(max-width: 639px)" />
+        <source srcSet="../../cloth/FocusMobile.png" media="(max-width: 1023px)" />
+        <source srcSet="../../cloth/Focuss.png" media="(min-width: 1024px)" />
         <img
           src="../../public/cloth/Focuss.png"
           alt="Focus Area"
